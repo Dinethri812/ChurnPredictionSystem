@@ -1,1 +1,1 @@
-# ChurnPredictionSystem
+Simple Churn Prediction App 💲
